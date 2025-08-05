@@ -1,2 +1,6 @@
 "Hello Git!" 
+<<<<<<< HEAD
 "new feature1"
+=======
+"new feature2"
+>>>>>>> feature-1
